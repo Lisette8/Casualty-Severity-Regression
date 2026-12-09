@@ -1,0 +1,2 @@
+Model,Accuracy,Log_Loss,Precision,Recall,Specificity,F1_Score,ROC_AUC,Train_Time_s,Predict_Time_s
+"KNN (K=11, manhattan)",0.7896,1.113,0.3771,0.079,0.9674,0.1306,0.6124,0.0043,3.2487
