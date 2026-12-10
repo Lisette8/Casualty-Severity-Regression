@@ -4,8 +4,8 @@ Projet de classification binaire (**Serious = 1** vs **Slight = 0**) sur le data
 
 ## Structure du projet
 - `notebooks/` : 1 notebook `.ipynb` minimaliste et étape par étape par algorithme + comparaison finale
-  1. `01_KNN_Classification.ipynb` — K-Nearest Neighbors (Cours Chap. 1)
-  2. `02_SVM_Classification.ipynb` — Support Vector Machine (Cours Chap. 1)
+  1. `01_KNN_Classification.ipynb` — K-Nearest Neighbors 
+  2. `02_SVM_Classification.ipynb` — Support Vector Machine
   3. `03_Decision_Tree_Classification.ipynb` — Decision Tree
   4. `04_Bagging_Classification.ipynb` — Bagging (Bootstrap Aggregating)
   5. `05_Random_Forest_Classification.ipynb` — Random Forest
