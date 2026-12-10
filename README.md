@@ -22,7 +22,7 @@ Projet de classification binaire (**Serious = 1** vs **Slight = 0**) sur le data
 - `results/` : métriques (`metrics_summary.csv`) et graphiques (`figures/`) générés automatiquement
 - `requirements.txt` : dépendances Python
 
-## Exécution rapide (Zed / Terminal)
+## Exécution rapide
 ```bash
 python3 scripts/01_knn_classification.py
 python3 scripts/02_svm_classification.py
